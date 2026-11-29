@@ -66,13 +66,19 @@ add_subdirectory(external/angelscript-dap)  # después de tu destino de AngelScr
 target_link_libraries(my_host PRIVATE angelscript_dap)
 ```
 
-## Proyectos relacionados
+## Relacionados
 
 | Proyecto | Uso |
 | --- | --- |
-| [angelscript-dap](https://github.com/angelscript-tools/angelscript-dap) | El núcleo del depurador y su soporte |
-| [angelscript-cli](https://github.com/angelscript-tools/angelscript-cli) | Ejecuta, comprueba y depura scripts desde la terminal |
 | [angelscript-lsp](https://github.com/angelscript-tools/angelscript-lsp) | Soporte del editor para VS Code |
+| [angelscript-cli](https://github.com/angelscript-tools/angelscript-cli) | Ejecuta, comprueba y depura scripts desde la terminal |
+| [angelscript-mcp](https://github.com/angelscript-tools/angelscript-mcp) | Servidor MCP para que los agentes de IA comprueben y naveguen scripts |
+| [angelscript-agent-kit](https://github.com/angelscript-tools/angelscript-agent-kit) | Skill e instalación en un paso para Claude Code, Codex, Gemini CLI y Antigravity |
+| [angelscript-dap](https://github.com/angelscript-tools/angelscript-dap) | El núcleo del depurador y su soporte |
+| [angelscript-jit](https://github.com/angelscript-tools/angelscript-jit) | Compilador JIT opcional |
+| [angelscript-engine](https://github.com/angelscript-tools/angelscript-engine) | Builds del SDK con parches para AngelScript 2.20 a 2.39 |
+| [tree-sitter-angelscript](https://github.com/angelscript-tools/tree-sitter-angelscript) | Gramática de Tree-sitter que usa el servidor de lenguaje |
+| [angelscript-api-dumper](https://github.com/angelscript-tools/angelscript-api-dumper) | Escribe stubs `.as.predefined` desde un motor en ejecución |
 | [asdebugger](https://github.com/Gaftherman/svencoop-asdebugger) | El complemento de Sven Co-op construido sobre el mismo núcleo |
 
 ## Licencia

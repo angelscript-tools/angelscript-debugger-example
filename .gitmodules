@@ -1,6 +1,9 @@
+# The gitlink is the pin; `tag` names it. Never run `git submodule update --remote`.
 [submodule "external/angelscript"]
 	path = external/angelscript
 	url = https://github.com/anjo76/angelscript
+	tag = v2.39.0
 [submodule "external/angelscript-dap"]
 	path = external/angelscript-dap
 	url = https://github.com/angelscript-tools/angelscript-dap
+	tag = v1.0.0
